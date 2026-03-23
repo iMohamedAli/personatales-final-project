@@ -1,0 +1,18 @@
+# --- Python (Research) ---
+research/venv/
+research/__pycache__/
+research/**/*.pyc
+
+# --- Next.js (Frontend) ---
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.vercel/
+frontend/npm-debug.log*
+frontend/next-env.d.ts
+
+# --- Global / Misc ---
+.DS_Store
+*.pem
+.env*

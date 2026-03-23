@@ -1,0 +1,135 @@
+{
+  "evaluation_date": "2026-03-19 20:45:28",
+  "reference_photo": "test_image.jpg",
+  "seed": 42,
+  "clip_available": true,
+  "models": [
+    {
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "model_type": "sd15",
+      "results": [
+        {
+          "prompt_index": 1,
+          "prompt": "a young child looking excitedly at a map of the aquarium, holding a stuffed animal, children's book illustration, soft watercolor, warm colors",
+          "file_path": "results/image_eval/sd15_prompt1.png",
+          "latency_seconds": 20.82,
+          "face_detected": true,
+          "face_similarity": 0.7559,
+          "clip_score": 34.74,
+          "num_steps": 25,
+          "guidance_scale": 7.5,
+          "resolution": 512,
+          "seed": 42,
+          "ip_adapter_scale": 0.8
+        },
+        {
+          "prompt_index": 2,
+          "prompt": "a young child jumping up and down in excitement, carrying a small toy fish, children's book illustration, soft watercolor, warm colors",
+          "file_path": "results/image_eval/sd15_prompt2.png",
+          "latency_seconds": 34.59,
+          "face_detected": true,
+          "face_similarity": 0.8098,
+          "clip_score": 30.35,
+          "num_steps": 25,
+          "guidance_scale": 7.5,
+          "resolution": 512,
+          "seed": 42,
+          "ip_adapter_scale": 0.8
+        }
+      ],
+      "summary": {
+        "total_latency_seconds": 55.41,
+        "avg_latency_seconds": 27.71,
+        "avg_face_similarity": 0.7829,
+        "avg_clip_score": 32.55,
+        "face_detection_rate": 1.0,
+        "images_generated": 2
+      }
+    },
+    {
+      "model": "stabilityai/sdxl-turbo",
+      "model_type": "sdxl_turbo",
+      "results": [
+        {
+          "prompt_index": 1,
+          "prompt": "a young child looking excitedly at a map of the aquarium, holding a stuffed animal, children's book illustration, soft watercolor, warm colors",
+          "file_path": "results/image_eval/sdxl_turbo_prompt1.png",
+          "latency_seconds": 50.45,
+          "face_detected": true,
+          "face_similarity": 0.6127,
+          "clip_score": 35.13,
+          "num_steps": 4,
+          "guidance_scale": 0.0,
+          "resolution": 512,
+          "seed": 42,
+          "ip_adapter_scale": 0.8
+        },
+        {
+          "prompt_index": 2,
+          "prompt": "a young child jumping up and down in excitement, carrying a small toy fish, children's book illustration, soft watercolor, warm colors",
+          "file_path": "results/image_eval/sdxl_turbo_prompt2.png",
+          "latency_seconds": 38.58,
+          "face_detected": true,
+          "face_similarity": 0.3574,
+          "clip_score": 35.45,
+          "num_steps": 4,
+          "guidance_scale": 0.0,
+          "resolution": 512,
+          "seed": 42,
+          "ip_adapter_scale": 0.8
+        }
+      ],
+      "summary": {
+        "total_latency_seconds": 89.03,
+        "avg_latency_seconds": 44.52,
+        "avg_face_similarity": 0.485,
+        "avg_clip_score": 35.29,
+        "face_detection_rate": 1.0,
+        "images_generated": 2
+      }
+    },
+    {
+      "model": "stabilityai/stable-diffusion-xl-base-1.0",
+      "model_type": "sdxl",
+      "results": [
+        {
+          "prompt_index": 1,
+          "prompt": "a young child looking excitedly at a map of the aquarium, holding a stuffed animal, children's book illustration, soft watercolor, warm colors",
+          "file_path": "results/image_eval/sdxl_prompt1.png",
+          "latency_seconds": 1718.08,
+          "face_detected": true,
+          "face_similarity": 0.7339,
+          "clip_score": 35.33,
+          "num_steps": 30,
+          "guidance_scale": 7.5,
+          "resolution": 1024,
+          "seed": 42,
+          "ip_adapter_scale": 0.8
+        },
+        {
+          "prompt_index": 2,
+          "prompt": "a young child jumping up and down in excitement, carrying a small toy fish, children's book illustration, soft watercolor, warm colors",
+          "file_path": "results/image_eval/sdxl_prompt2.png",
+          "latency_seconds": 1587.7,
+          "face_detected": true,
+          "face_similarity": 0.6247,
+          "clip_score": 37.92,
+          "num_steps": 30,
+          "guidance_scale": 7.5,
+          "resolution": 1024,
+          "seed": 42,
+          "ip_adapter_scale": 0.8
+        }
+      ],
+      "summary": {
+        "total_latency_seconds": 3305.78,
+        "avg_latency_seconds": 1652.89,
+        "avg_face_similarity": 0.6793,
+        "avg_clip_score": 36.62,
+        "face_detection_rate": 1.0,
+        "images_generated": 2
+      }
+    }
+  ]
+}
+
